@@ -34,6 +34,8 @@ Night Dogs
 Kings of New York
 / Jeremy Lee
 
+New Dark Age: Technology and the End of the Future / Bridle, James
+
 Swipe to Unlock: The Primer on Technology and Business Strategy
 / Parth Detroja, Aditya Agashe, Neel Mehta
 
