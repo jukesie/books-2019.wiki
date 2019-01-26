@@ -48,6 +48,8 @@ The Border
 Escaping the Build Trap: How Effective Product Management Creates Real Value
 / Melissa Perri
 
+Binti / Okorafor, Nnedi
+
 Future Ethics
 / Cennydd Bowles
 
