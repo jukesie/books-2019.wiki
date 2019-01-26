@@ -26,6 +26,8 @@ The Open Revolution: Rewriting the rules of the information age / Pollock, Rufus
 All Systems Red: The Murderbot Diaries
 / Martha Wells
 
+Lost and Founder / Fishkin, Rand
+
 Night Dogs
 / Kent Anderson
 
