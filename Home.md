@@ -1,4 +1,4 @@
-## Completed
+## Done
 
 Beastie Boys Book
 
@@ -7,14 +7,14 @@ Perspectives
 
 
 ***
-## Reading
+## In progress
 
 Lab Rats
 / Dan Lyons
 
 
 ***
-## Reading next
+## Book Backlog
 
 Bad Blood
 / John Carreyrou
@@ -27,6 +27,10 @@ All Systems Red: The Murderbot Diaries
 / Martha Wells
 
 Lost and Founder / Fishkin, Rand
+
+Embedded / Abnett, Dan
+
+Gnomon / Harkaway, Nick
 
 Night Dogs
 / Kent Anderson
