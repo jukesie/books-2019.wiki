@@ -21,6 +21,7 @@ Bad Blood
 
 A Big Ship at the Edge of the Universe / White, Alex
 
+The Open Revolution: Rewriting the rules of the information age / Pollock, Rufus
 
 All Systems Red: The Murderbot Diaries
 / Martha Wells
