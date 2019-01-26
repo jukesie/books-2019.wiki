@@ -10,63 +10,63 @@ Public Digital
 ## Reading
 
 Lab Rats
-- Dan Lyons
+/ Dan Lyons
 
 
 ***
 ## Reading next
 
 Bad Blood
-- John Carreyrou
+/ John Carreyrou
 
 
 All Systems Red: The Murderbot Diaries
-- Martha Wells
+/ Martha Wells
 
 Night Dogs
-- Kent Anderson
+/ Kent Anderson
 
 Kings of New York
-- Jeremy Lee
+/ Jeremy Lee
 
 Swipe to Unlock: The Primer on Technology and Business Strategy
-- Parth Detroja, Aditya Agashe, Neel Mehta
+/ Parth Detroja, Aditya Agashe, Neel Mehta
 
 The Axeman's Jazz 
-- Ray Celestin
+/ Ray Celestin
 
 The Border
-- Don Winslow
+/ Don Winslow
 
 Escaping the Build Trap: How Effective Product Management Creates Real Value
-- Melissa Perri
+/ Melissa Perri
 
 Future Ethics
-- Cennydd Bowles
+/ Cennydd Bowles
 
 The 2020 Commission Report on the North Korean Nuclear Attacks Against The United States
-- Dr Jeffrey Lewis
+/ Dr Jeffrey Lewis
 
 City Without Stars
-- Tim Baker
+/ Tim Baker
 
 Spaceman of Bohemia
-- Jaroslav Kalfar
+/ Jaroslav Kalfar
 
 Tech Humanist: How You Can Make Technology Better for Business and Better for Humans
-- Kate O'Neill
+/ Kate O'Neill
 
 What's Your Type?: The Strange History of Myers-Briggs and the Birth of Personality Testing
-- Merve Emre
+/ Merve Emre
 
 The Entrepreneurial State: Debunking Public vs. Private Sector Myths
-- Mariana Mazzucato
+/ Mariana Mazzucato
 
 The Hacienda: How Not to Run a Club
-- Peter Hook
+/ Peter Hook
 
 Made by Humans: The AI Condition
-- Ellen Broad
+/ Ellen Broad
 
 Bluffocracy
-- James Ball, Andrew Greenway
+/ James Ball, Andrew Greenway
