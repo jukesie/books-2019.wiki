@@ -1,0 +1,72 @@
+## Completed
+
+Beastie Boys Book
+
+Perspectives
+Public Digital
+
+
+***
+## Reading
+
+Lab Rats
+- Dan Lyons
+
+
+***
+## Reading next
+
+Bad Blood
+- John Carreyrou
+
+
+All Systems Red: The Murderbot Diaries
+- Martha Wells
+
+Night Dogs
+- Kent Anderson
+
+Kings of New York
+- Jeremy Lee
+
+Swipe to Unlock: The Primer on Technology and Business Strategy
+- Parth Detroja, Aditya Agashe, Neel Mehta
+
+The Axeman's Jazz 
+- Ray Celestin
+
+The Border
+- Don Winslow
+
+Escaping the Build Trap: How Effective Product Management Creates Real Value
+- Melissa Perri
+
+Future Ethics
+- Cennydd Bowles
+
+The 2020 Commission Report on the North Korean Nuclear Attacks Against The United States
+- Dr Jeffrey Lewis
+
+City Without Stars
+- Tim Baker
+
+Spaceman of Bohemia
+- Jaroslav Kalfar
+
+Tech Humanist: How You Can Make Technology Better for Business and Better for Humans
+- Kate O'Neill
+
+What's Your Type?: The Strange History of Myers-Briggs and the Birth of Personality Testing
+- Merve Emre
+
+The Entrepreneurial State: Debunking Public vs. Private Sector Myths
+- Mariana Mazzucato
+
+The Hacienda: How Not to Run a Club
+- Peter Hook
+
+Made by Humans: The AI Condition
+- Ellen Broad
+
+Bluffocracy
+- James Ball, Andrew Greenway
